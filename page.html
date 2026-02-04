@@ -1,0 +1,194 @@
+<<<<<<< HEAD
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="assets/styles/style.css">
+    <title>Landing Page</title>
+</head>
+
+<body>
+
+    <div class="bg-sky-100 w-full h-screen relative overflow-hidden">
+        <header class="flex justify-content-center absolute -mb-1 inset-x-0 top-0 z-50 logos">
+            <nav aria-label="Global" class="flex items-center  justify-between p-6 lg:px-8">
+                <div class="flex lg:flex-1 gap-2">
+                    <a href="#" class="-m-1.5 p-1.5 width-200px">
+                        <span class="sr-only">Your Company</span>
+                        <img src="assets/img/12 copy.png" alt="" class="h-8 w-auto" />
+                    </a>
+                    <a href="#" class="-m-1.5 ms-1 p-1.5 width-200px">
+                        <span class="sr-only"></span>
+                        <img src="assets/img/semudah.png" alt="" class="h-8 w-auto" />
+                    </a>
+                    <a href="#" class="-m-1.5 ms-1 p-1.5 width-200px">
+                        <span class="sr-only">Your Company</span>
+                        <img src="assets/img/dp-logo.png" alt="" class="h-8 w-auto" />
+                    </a>
+                </div>
+        </header>
+
+        <!-- Carousel Full Screen -->
+        <div id="default-carousel" class="absolute inset-0 w-full h-full carousel" data-carousel="slide">
+            <!-- Carousel wrapper -->
+            <div class="carousel-track relative w-full h-full">
+                <!-- Item 1 -->
+                <div class="carousel-item active absolute inset-0 w-full h-full items-center justify-center">
+                    <img src="assets/img/semudah.png" class="w-full h-full max-h-[100% ]object-contain" alt="carousel 1">
+                </div>
+                <!-- Item 2 -->
+                <div class="carousel-item absolute inset-0 w-full h-full items-center justify-center">
+                    <img src="assets/img/joko.webp" class="w-full h-full max-h-[100% ]object-contain" alt="carousel 2">
+                </div>
+                <!-- Item 3 -->
+                <div class="carousel-item absolute inset-0 w-full h-full items-center justify-center">
+                    <img src="assets/img/Jule-bigmo.jpeg" class="max-w-full max-h-full object-contain" alt="carousel 3">
+                </div>
+                <div class="carousel-item absolute inset-0 w-full h-full items-center justify-center">
+                    <img src="assets/img/dp-logo.png" class="max-w-full max-h-full object-contain" alt="carousel 3">
+                </div>
+            </div>
+
+            <!-- Slider controls
+            <button type="button"
+                class="absolute top-0 start-0 z-30 flex items-center justify-center h-full px-4 cursor-pointer group focus:outline-none"
+                data-carousel-prev onclick="previousSlide()">
+                <span
+                    class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-white/30 dark:bg-gray-800/30 group-hover:bg-white/50 dark:group-hover:bg-gray-800/60 group-focus:ring-4 group-focus:ring-white dark:group-focus:ring-gray-800/70 group-focus:outline-none">
+                    <svg class="w-5 h-5 text-white rtl:rotate-180" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"
+                        width="24" height="24" fill="none" viewBox="0 0 24 24">
+                        <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="m15 19-7-7 7-7" />
+                    </svg>
+                    <span class="sr-only">Previous</span>
+                </span>
+            </button>
+            <button type="button"
+                class="absolute top-0 end-0 z-30 flex items-center justify-center h-full px-4 cursor-pointer group focus:outline-none"
+                data-carousel-next onclick="nextSlide()">
+                <span
+                    class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-white/30 dark:bg-gray-800/30 group-hover:bg-white/50 dark:group-hover:bg-gray-800/60 group-focus:ring-4 group-focus:ring-white dark:group-focus:ring-gray-800/70 group-focus:outline-none">
+                    <svg class="w-5 h-5 text-white rtl:rotate-180" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"
+                        width="24" height="24" fill="none" viewBox="0 0 24 24">
+                        <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="m9 5 7 7-7 7" />
+                    </svg>
+                    <span class="sr-only">Next</span>
+                </span>
+            </button>
+        </div> -->
+
+        <!-- Decorative gradient background -->
+        <div aria-hidden="true" class="absolute inset-0 -z-10 transform-gpu overflow-hidden blur-3xl">
+            <div style="clip-path: polygon(74.1% 44.1%, 100% 61.6%, 97.5% 26.9%, 85.5% 0.1%, 80.7% 2%, 72.5% 32.5%, 60.2% 62.4%, 52.4% 68.1%, 47.5% 58.3%, 45.2% 34.5%, 27.5% 76.7%, 0.1% 64.9%, 17.9% 100%, 27.6% 76.8%, 76.1% 97.7%, 74.1% 44.1%)"
+                class="relative left-[calc(50%+3rem)] aspect-[1155/678] w-[36.125rem] -translate-x-1/2 bg-gradient-to-tr from-[#ff80b5] to-[#9089fc] opacity-30 sm:left-[calc(50%+36rem)] sm:w-[72.1875rem]">
+            </div>
+        </div>
+    </div>
+
+</body>
+<script src="/assets/script/script.js"></script>
+
+=======
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="assets/styles/style.css">
+    <title>Landing Page</title>
+</head>
+
+<body>
+
+    <div class="bg-sky-100 w-full h-screen relative overflow-hidden">
+        <header class="flex justify-content-center absolute -mb-1 inset-x-0 top-0 z-50 logos">
+            <nav aria-label="Global" class="flex items-center  justify-between p-6 lg:px-8">
+                <div class="flex lg:flex-1 gap-2">
+                    <a href="#" class="-m-1.5 p-1.5 width-200px">
+                        <span class="sr-only">Your Company</span>
+                        <img src="assets/img/12 copy.png" alt="" class="h-8 w-auto" />
+                    </a>
+                    <a href="#" class="-m-1.5 ms-1 p-1.5 width-200px">
+                        <span class="sr-only"></span>
+                        <img src="assets/img/semudah.png" alt="" class="h-8 w-auto" />
+                    </a>
+                    <a href="#" class="-m-1.5 ms-1 p-1.5 width-200px">
+                        <span class="sr-only">Your Company</span>
+                        <img src="assets/img/dp-logo.png" alt="" class="h-8 w-auto" />
+                    </a>
+                </div>
+        </header>
+
+        <!-- Carousel Full Screen -->
+        <div id="default-carousel" class="absolute inset-0 w-full h-full carousel" data-carousel="slide">
+            <!-- Carousel wrapper -->
+            <div class="carousel-track relative w-full h-full">
+                <!-- Item 1 -->
+                <div class="carousel-item active absolute inset-0 w-full h-full items-center justify-center">
+                    <img src="assets/img/semudah.png" class="max-w-full max-h-full object-contain" alt="carousel 1">
+                </div>
+                <!-- Item 2 -->
+                <div class="carousel-item absolute inset-0 w-full h-full items-center justify-center">
+                    <img src="assets/img/joko.webp" class="max-w-full max-h-full object-contain" alt="carousel 2">
+                </div>
+                <!-- Item 3 -->
+                <div class="carousel-item absolute inset-0 w-full h-full items-center justify-center">
+                    <img src="assets/img/Jule-bigmo.jpeg" class="max-w-full max-h-full object-contain" alt="carousel 3">
+                </div>
+                <div class="carousel-item absolute inset-0 w-full h-full items-center justify-center">
+                    <img src="assets/img/dp-logo.png" class="max-w-full max-h-full object-contain" alt="carousel 3">
+                </div>
+            </div>
+
+            <!-- Slider controls
+            <button type="button"
+                class="absolute top-0 start-0 z-30 flex items-center justify-center h-full px-4 cursor-pointer group focus:outline-none"
+                data-carousel-prev onclick="previousSlide()">
+                <span
+                    class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-white/30 dark:bg-gray-800/30 group-hover:bg-white/50 dark:group-hover:bg-gray-800/60 group-focus:ring-4 group-focus:ring-white dark:group-focus:ring-gray-800/70 group-focus:outline-none">
+                    <svg class="w-5 h-5 text-white rtl:rotate-180" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"
+                        width="24" height="24" fill="none" viewBox="0 0 24 24">
+                        <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="m15 19-7-7 7-7" />
+                    </svg>
+                    <span class="sr-only">Previous</span>
+                </span>
+            </button>
+            <button type="button"
+                class="absolute top-0 end-0 z-30 flex items-center justify-center h-full px-4 cursor-pointer group focus:outline-none"
+                data-carousel-next onclick="nextSlide()">
+                <span
+                    class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-white/30 dark:bg-gray-800/30 group-hover:bg-white/50 dark:group-hover:bg-gray-800/60 group-focus:ring-4 group-focus:ring-white dark:group-focus:ring-gray-800/70 group-focus:outline-none">
+                    <svg class="w-5 h-5 text-white rtl:rotate-180" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"
+                        width="24" height="24" fill="none" viewBox="0 0 24 24">
+                        <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="m9 5 7 7-7 7" />
+                    </svg>
+                    <span class="sr-only">Next</span>
+                </span>
+            </button>
+        </div> -->
+
+        <!-- Decorative gradient background -->
+        <div aria-hidden="true" class="absolute inset-0 -z-10 transform-gpu overflow-hidden blur-3xl">
+            <div style="clip-path: polygon(74.1% 44.1%, 100% 61.6%, 97.5% 26.9%, 85.5% 0.1%, 80.7% 2%, 72.5% 32.5%, 60.2% 62.4%, 52.4% 68.1%, 47.5% 58.3%, 45.2% 34.5%, 27.5% 76.7%, 0.1% 64.9%, 17.9% 100%, 27.6% 76.8%, 76.1% 97.7%, 74.1% 44.1%)"
+                class="relative left-[calc(50%+3rem)] aspect-[1155/678] w-[36.125rem] -translate-x-1/2 bg-gradient-to-tr from-[#ff80b5] to-[#9089fc] opacity-30 sm:left-[calc(50%+36rem)] sm:w-[72.1875rem]">
+            </div>
+        </div>
+    </div>
+
+</body>
+<script src="/assets/script/script.js"></script>
+
+>>>>>>> 0a39115c3dbcdd43e23e0b02ce41146ba19fb4f6
+</html>

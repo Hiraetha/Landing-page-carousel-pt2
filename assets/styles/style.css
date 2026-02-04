@@ -1,0 +1,46 @@
+<<<<<<< HEAD
+body,
+html {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  overflow: hidden;
+}
+
+.carousel-item {
+  display: none;
+}
+
+.carousel-item.active {
+  display: flex;
+}
+
+.carousel {
+  padding: 40px;
+  margin-right: 20px;
+  margin-top: 30px;
+  justify-content: center;
+=======
+body,
+html {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  overflow: hidden;
+}
+
+.carousel-item {
+  display: none;
+}
+
+.carousel-item.active {
+  display: flex;
+}
+
+.carousel {
+  padding: 40px;
+  margin-right: 20px;
+  margin-top: 30px;
+  justify-content: center;
+>>>>>>> 0a39115c3dbcdd43e23e0b02ce41146ba19fb4f6
+}
